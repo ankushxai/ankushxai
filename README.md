@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Ankush! 👋
 
-<!--
-**ankushxai/ankushxai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI/ML graduate currently transitioning into Applied AI Engineering.
 
-Here are some ideas to get you started:
+I'm rebuilding my technical foundations, learning by doing, and working towards building reliable, practical AI systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+
+- Python and programming fundamentals
+- Git and GitHub
+- Software engineering foundations
+
+## 🎯 My Goal
+
+To become an Applied AI Engineer who not only understands how to build systems, but also why they work, where they fail, and how to improve them.
+
+---
+
+Learning, experimenting, making mistakes, and getting a little better every day.
